@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Primer commit - app Piezas de Caza"
+git remote add origin https://github.com/tu-usuario/tu-repositorio.git
+git branch -M main
+git push -u origin main
